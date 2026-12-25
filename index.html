@@ -4,6 +4,7 @@
 <title>Rud Østrup Olsen</title>
 <meta name="description" content="Historier skrevet af Rud Østrup Olsen, samlet og digitaliseret af familien. Her kan de læses, hentes og høres.">
 <meta name="robots" content="noindex">
+<link rel="alternate" type="application/rss+xml" title="Rud Østrup Olsens lydbøger" href="podcast/feed.xml">
 <style>
  :root{--papir:#f4eee4;--blæk:#2e2925;--dæmpet:#6d6258;--rød:#8f3b2a;--kort:#fbf8f2}
  *{box-sizing:border-box}
@@ -28,6 +29,11 @@
  .hent{font:600 .88em -apple-system,system-ui,sans-serif;color:var(--rød)}
  .snart{font:600 .8em -apple-system,system-ui,sans-serif;color:var(--dæmpet);background:#ece4d7;border-radius:99px;padding:.3em .8em}
  .kommer{opacity:.92}
+ .podcast{display:flex;gap:20px;align-items:center;margin:22px 0 0;padding:16px 22px;border:1px solid #d9cfc1;border-radius:10px;color:var(--dæmpet);text-decoration:none}
+ .podcast:hover{background:var(--kort)}
+ .podcast img{width:76px;height:76px;border-radius:6px}
+ .podcast b{display:block;font-weight:normal;font-size:1.2em;color:var(--blæk)}
+ .podcast .hent{margin-left:auto;white-space:nowrap}
  .top{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;margin:0 0 3.4em}
  .portraet{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 14px 40px rgba(60,40,20,.22);
    outline:1px solid rgba(255,255,255,.5);outline-offset:-8px}
@@ -41,7 +47,7 @@
  #stor::backdrop{background:rgba(28,24,20,.9)}
  #stor img{display:block;max-width:94vw;max-height:94vh;border-radius:3px;cursor:zoom-out}
  footer{margin-top:3em;border-top:1px solid #d9cfc1;padding-top:1em;font-size:.85em;color:var(--dæmpet)}
- @media (max-width:700px){ .top{grid-template-columns:1fr;gap:24px} .portraet{max-width:220px} .fotos{display:grid;grid-template-columns:1fr 1fr;gap:8px} .foto img{aspect-ratio:1;object-fit:cover;object-position:50% 30%} .fotos.ulige .foto:first-child{grid-row:span 2} .fotos.ulige .foto:first-child img{aspect-ratio:auto;height:100%} .vaerk{grid-template-columns:1fr;gap:16px} h1{font-size:2.2em} main{padding-top:36px} }
+ @media (max-width:700px){ .podcast{display:grid;grid-template-columns:76px 1fr;gap:8px 16px;padding:16px} .podcast .hent{grid-column:2;margin:0} .top{grid-template-columns:1fr;gap:24px} .portraet{max-width:220px} .fotos{display:grid;grid-template-columns:1fr 1fr;gap:8px} .foto img{aspect-ratio:1;object-fit:cover;object-position:50% 30%} .fotos.ulige .foto:first-child{grid-row:span 2} .fotos.ulige .foto:first-child img{aspect-ratio:auto;height:100%} .vaerk{grid-template-columns:1fr;gap:16px} h1{font-size:2.2em} main{padding-top:36px} }
 </style></head><body><main>
 <header class="top uden"><div><h1>Rud Østrup Olsen</h1>
 <p class="intro">Historier skrevet af Rud Østrup Olsen, samlet og digitaliseret af familien. Her kan de læses, hentes og høres.</p></div></header>
@@ -55,6 +61,8 @@
 <a class="vaerk" href="den-usynlige-abe/"><img src="den-usynlige-abe/omslag.jpg" alt="" loading="lazy" class="bog"><div class="tekst"><span class="type">Børneroman</span><h2>Den usynlige abe</h2>
  <p>Zoologisk Have har fået en ny abe, solskinspelsaben Kristian fra bjerget Omga-Bubu. Men buret ser tomt ud, gyngen svinger af sig selv, og snart forsvinder både gulerødder, pølser og et bundt nøgler. Direktør Skovgren, dyrepasser Hansen og professor Pedersen må ud at lede efter en abe, ingen kan se, og direktørens børnebørn, Morten og Kristine, hjælper til.</p><span class="hent">Læs og hent →</span></div></a>
 </div>
+<a class="podcast" href="podcast/"><img src="podcast/omslag.jpg" alt="" loading="lazy"><span><b>Lydbøgerne som podcast</b>
+ Abonnér i din podcast-app, så kommer nye lydbøger af sig selv.</span><span class="hent">Abonnér →</span></a>
 <section class="fotos ulige" aria-label="Billeder af Rud Østrup Olsen"><a class="foto" href="fotos/foto-1-stor.jpg?v=3b4a6d53" style="flex:0.926"><img src="fotos/foto-1.jpg?v=d96b199d" width="648" height="700" alt="Rud i en kurvestol med en lille killing på brystet, 1968" loading="lazy"></a><a class="foto" href="fotos/foto-2-stor.jpg?v=72c836c5" style="flex:1.499"><img src="fotos/foto-2.jpg?v=378cba84" width="700" height="467" alt="Rud i lys jakke foran en have med buske" loading="lazy"></a><a class="foto" href="fotos/foto-3-stor.jpg?v=3b667132" style="flex:1.333"><img src="fotos/foto-3.jpg?v=f0d091fa" width="700" height="525" alt="Rud smiler ved et vindue i en stue med billeder på væggen" loading="lazy"></a><a class="foto" href="fotos/foto-4-stor.jpg?v=bd8d1376" style="flex:1.333"><img src="fotos/foto-4.jpg?v=3766704b" width="700" height="525" alt="Rud i profil med alpehue og briller" loading="lazy"></a><a class="foto" href="fotos/foto-5-stor.jpg?v=71c4e6af" style="flex:1.333"><img src="fotos/foto-5.jpg?v=34817949" width="700" height="525" alt="Rud vinker ved et bord pyntet med påskeæg" loading="lazy"></a></section><dialog id="stor"><img alt=""></dialog>
 <footer>Flere værker kommer til efterhånden, som de bliver digitaliseret.<br>© Rud Østrup Olsen. Alle rettigheder forbeholdt. Må frit læses, høres og hentes til privat brug. Genudgivelse, bearbejdelse, salg og anden offentlig brug kræver tilladelse fra rettighedshaverne.</footer>
 </main>

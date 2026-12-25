@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Rud Østrup Olsens lydbøger</title>
+  <link>https://mortenlindow.github.io/rud-oestrup-olsen/</link>
+  <atom:link href="https://mortenlindow.github.io/rud-oestrup-olsen/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Historier skrevet af Rud Østrup Olsen og læst op af familien. Nye lydbøger kommer til, efterhånden som de bliver indtalt.</description>
+  <language>da</language>
+  <copyright>© Rud Østrup Olsen. Alle rettigheder forbeholdt. Må frit læses, høres og hentes til privat brug. Genudgivelse, bearbejdelse, salg og anden offentlig brug kræver tilladelse fra rettighedshaverne.</copyright>
+  <image><url>https://mortenlindow.github.io/rud-oestrup-olsen/podcast/omslag.jpg</url><title>Rud Østrup Olsens lydbøger</title><link>https://mortenlindow.github.io/rud-oestrup-olsen/</link></image>
+  <itunes:author>Rud Østrup Olsen</itunes:author>
+  <itunes:image href="https://mortenlindow.github.io/rud-oestrup-olsen/podcast/omslag.jpg"/>
+  <itunes:category text="Kids &amp; Family"><itunes:category text="Stories for Kids"/></itunes:category>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+   <title>Tobias og Strit som sørøvere</title>
+   <link>https://mortenlindow.github.io/rud-oestrup-olsen/tobias-og-strit/</link>
+   <guid isPermaLink="false">tobias-og-strit-som-soeroevere-lydbog</guid>
+   <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+   <description>&lt;p&gt;Købmand Tobias og drengen Strit lukker forretningen, køber skibet Havets Dronning og bliver sørøvere. Skrevet og tegnet med farveblyant til forfatterens søn Niels.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://mortenlindow.github.io/rud-oestrup-olsen/tobias-og-strit/&quot;&gt;Læs også bogen&lt;/a&gt;&lt;/p&gt;</description>
+   <enclosure url="https://github.com/mortenlindow/rud-oestrup-olsen/releases/download/tobias-og-strit-v1/tobias-og-strit-som-soeroevere-lydbog.mp3" length="26359452" type="audio/mpeg"/>
+   <itunes:duration>2178</itunes:duration>
+   <itunes:image href="https://mortenlindow.github.io/rud-oestrup-olsen/podcast/tobias-og-strit.jpg"/>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
